@@ -39,6 +39,9 @@ SPDX-License-Identifier: BSD-3-Clause
       <!-- Interaction-specific info and exchange status -->
       <WalletInteraction />
 
+      <!-- Verifier identifiers (did:web and both did:key forms) -->
+      <VerifierDidInfo :verifier-did="context.verifierDid" />
+
       <!-- Persistent switch control: opens the picker modal (generic label)
            when the picker is visible, or switches directly to the next
            connection option (destination label) when it is hidden. -->
@@ -126,6 +129,7 @@ import {useExchange} from '../composables/useExchange.js';
 import {usePickerReporting} from '../composables/usePickerReporting.js';
 import {useReactiveI18n} from '../composables/useReactiveI18n.js';
 import {useWalletInteraction} from '../composables/useWalletInteraction.js';
+import VerifierDidInfo from './VerifierDidInfo.vue';
 import WalletInteraction from './WalletInteraction.vue';
 import {WALLETS_REGISTRY} from '../../common/wallets/index.js';
 
